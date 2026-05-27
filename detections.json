@@ -1,0 +1,170 @@
+[
+  {
+    "timestamp": "2026-05-27T12:06:04.249444",
+    "type": "PORT SCAN DETECTED",
+    "severity": "high",
+    "src_ip": "20.189.173.3",
+    "dst_ip": "172.20.10.7",
+    "details": "Multiple ports accessed: 1 ports in 5 seconds"
+  },
+  {
+    "timestamp": "2026-05-27T12:06:04.250083",
+    "type": "PORT SCAN DETECTED",
+    "severity": "high",
+    "src_ip": "20.189.173.3",
+    "dst_ip": "172.20.10.7",
+    "details": "Multiple ports accessed: 1 ports in 5 seconds"
+  },
+  {
+    "timestamp": "2026-05-27T12:06:04.261180",
+    "type": "PORT SCAN DETECTED",
+    "severity": "high",
+    "src_ip": "20.189.173.3",
+    "dst_ip": "172.20.10.7",
+    "details": "Multiple ports accessed: 1 ports in 5 seconds"
+  },
+  {
+    "timestamp": "2026-05-27T12:06:04.345861",
+    "type": "PORT SCAN DETECTED",
+    "severity": "high",
+    "src_ip": "20.189.173.3",
+    "dst_ip": "172.20.10.7",
+    "details": "Multiple ports accessed: 1 ports in 5 seconds"
+  },
+  {
+    "timestamp": "2026-05-27T12:06:04.451645",
+    "type": "PORT SCAN DETECTED",
+    "severity": "high",
+    "src_ip": "20.189.173.3",
+    "dst_ip": "172.20.10.7",
+    "details": "Multiple ports accessed: 1 ports in 5 seconds"
+  },
+  {
+    "timestamp": "2026-05-27T12:06:04.452553",
+    "type": "PORT SCAN DETECTED",
+    "severity": "high",
+    "src_ip": "20.189.173.3",
+    "dst_ip": "172.20.10.7",
+    "details": "Multiple ports accessed: 1 ports in 5 seconds"
+  },
+  {
+    "timestamp": "2026-05-27T12:06:08.504999",
+    "type": "PORT SCAN DETECTED",
+    "severity": "high",
+    "src_ip": "20.189.173.3",
+    "dst_ip": "172.20.10.7",
+    "details": "Multiple ports accessed: 2 ports in 5 seconds"
+  },
+  {
+    "timestamp": "2026-05-27T12:06:08.666591",
+    "type": "PORT SCAN DETECTED",
+    "severity": "high",
+    "src_ip": "20.189.173.3",
+    "dst_ip": "172.20.10.7",
+    "details": "Multiple ports accessed: 2 ports in 5 seconds"
+  },
+  {
+    "timestamp": "2026-05-27T12:06:08.886276",
+    "type": "PORT SCAN DETECTED",
+    "severity": "high",
+    "src_ip": "20.189.173.3",
+    "dst_ip": "172.20.10.7",
+    "details": "Multiple ports accessed: 2 ports in 5 seconds"
+  },
+  {
+    "timestamp": "2026-05-27T12:06:08.888126",
+    "type": "PORT SCAN DETECTED",
+    "severity": "high",
+    "src_ip": "20.189.173.3",
+    "dst_ip": "172.20.10.7",
+    "details": "Multiple ports accessed: 2 ports in 5 seconds"
+  },
+  {
+    "timestamp": "2026-05-27T12:06:08.888820",
+    "type": "PORT SCAN DETECTED",
+    "severity": "high",
+    "src_ip": "20.189.173.3",
+    "dst_ip": "172.20.10.7",
+    "details": "Multiple ports accessed: 2 ports in 5 seconds"
+  },
+  {
+    "timestamp": "2026-05-27T12:06:08.889507",
+    "type": "PORT SCAN DETECTED",
+    "severity": "high",
+    "src_ip": "20.189.173.3",
+    "dst_ip": "172.20.10.7",
+    "details": "Multiple ports accessed: 2 ports in 5 seconds"
+  },
+  {
+    "timestamp": "2026-05-27T12:06:08.890163",
+    "type": "PORT SCAN DETECTED",
+    "severity": "high",
+    "src_ip": "20.189.173.3",
+    "dst_ip": "172.20.10.7",
+    "details": "Multiple ports accessed: 2 ports in 5 seconds"
+  },
+  {
+    "timestamp": "2026-05-27T12:06:26.435865",
+    "type": "PORT SCAN DETECTED",
+    "severity": "high",
+    "src_ip": "54.225.227.202",
+    "dst_ip": "172.20.10.7",
+    "details": "Multiple ports accessed: 1 ports in 5 seconds"
+  },
+  {
+    "timestamp": "2026-05-27T12:06:26.437025",
+    "type": "PORT SCAN DETECTED",
+    "severity": "high",
+    "src_ip": "54.225.227.202",
+    "dst_ip": "172.20.10.7",
+    "details": "Multiple ports accessed: 1 ports in 5 seconds"
+  },
+  {
+    "timestamp": "2026-05-27T12:06:26.462335",
+    "type": "PORT SCAN DETECTED",
+    "severity": "high",
+    "src_ip": "54.225.227.202",
+    "dst_ip": "172.20.10.7",
+    "details": "Multiple ports accessed: 1 ports in 5 seconds"
+  },
+  {
+    "timestamp": "2026-05-27T12:06:26.577568",
+    "type": "PORT SCAN DETECTED",
+    "severity": "high",
+    "src_ip": "54.225.227.202",
+    "dst_ip": "172.20.10.7",
+    "details": "Multiple ports accessed: 1 ports in 5 seconds"
+  },
+  {
+    "timestamp": "2026-05-27T12:07:40.836489",
+    "type": "PORT SCAN DETECTED",
+    "severity": "high",
+    "src_ip": "20.42.73.26",
+    "dst_ip": "172.20.10.7",
+    "details": "Multiple ports accessed: 1 ports in 5 seconds"
+  },
+  {
+    "timestamp": "2026-05-27T12:07:40.983160",
+    "type": "PORT SCAN DETECTED",
+    "severity": "high",
+    "src_ip": "20.42.73.26",
+    "dst_ip": "172.20.10.7",
+    "details": "Multiple ports accessed: 1 ports in 5 seconds"
+  },
+  {
+    "timestamp": "2026-05-27T12:07:40.983864",
+    "type": "PORT SCAN DETECTED",
+    "severity": "high",
+    "src_ip": "20.42.73.26",
+    "dst_ip": "172.20.10.7",
+    "details": "Multiple ports accessed: 1 ports in 5 seconds"
+  },
+  {
+    "timestamp": "2026-05-27T12:09:07.348295",
+    "type": "SUSPICIOUS DNS QUERY",
+    "severity": "medium",
+    "src_ip": "172.20.10.7",
+    "dst_ip": "8.8.8.8",
+    "details": "Domain: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.example.com - Suspiciously long DNS query"
+  }
+]
